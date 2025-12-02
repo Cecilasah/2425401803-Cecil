@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fdfdfd;
+}
+
+.topnav {
+    background: #000;
+    overflow: hidden;
+}
+.topnav a {
+    float: left;
+    padding: 14px 18px;
+    color: white;
+    text-decoration: none;
+}
+.topnav a:hover {
+    background: #ccc;
+    color: black;
+}
+.active {
+    background: #990000;
+}
+
+main {
+    padding: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid #555;
+}
+th {
+    background: #990000;
+    color: white;
+    padding: 10px;
+}
+td {
+    padding: 10px;
+}
+
+footer {
+    background: #000;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}

@@ -1,0 +1,108 @@
+/* Reset & Base */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0faf5; /* soft greenish background for eco vibe */
+    color: #333;
+}
+
+/* Navigation */
+.topnav {
+    overflow: hidden;
+    background-color: #2e7d32; /* dark green for eco theme */
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+.topnav a {
+    float: left;
+    color: #fff;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 600;
+}
+.topnav a:hover {
+    background: #a5d6a7; /* light green hover */
+    color: #2e7d32;
+    border-radius: 4px;
+}
+.active {
+    background: #66bb6a;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: #d0f0c0; /* subtle eco-friendly green background */
+}
+.hero-img {
+    width: 80%;
+    max-width: 700px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-size: 2.5em;
+    color: #2e7d32;
+}
+.hero p {
+    font-size: 1.2em;
+    color: #555;
+}
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #2e7d32;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #66bb6a;
+}
+
+/* Main Section */
+main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 30px 20px;
+    gap: 20px;
+}
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    flex: 1 1 250px;
+    max-width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card-img {
+    width: 80%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #2e7d32;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 500;
+}

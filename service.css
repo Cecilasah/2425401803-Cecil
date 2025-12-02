@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: #ffffff;
+}
+
+.topnav {
+    background-color: #333;
+    overflow: hidden;
+}
+.topnav a {
+    float: left;
+    padding: 14px 20px;
+    color: #f2f2f2;
+    text-decoration: none;
+}
+.topnav a:hover {
+    background: #ddd;
+    color: black;
+}
+.active {
+    background: #0066ff;
+}
+
+main {
+    padding: 25px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td {
+    border: 1px solid #222;
+}
+th {
+    background: #0066ff;
+    color: white;
+    padding: 12px;
+}
+td {
+    padding: 12px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.card-img {
+  width: 100%;         /* Make image span the full width of the card */
+  height: 150px;       /* Fixed height for uniformity */
+  object-fit: cover;   /* Crop or scale image without distortion */
+  border-radius: 8px;  /* Rounded corners to match card style */
+  margin-bottom: 15px; /* Space between image and heading */
+}
